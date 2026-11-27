@@ -1,0 +1,188 @@
+{
+  "venue": {
+    "id": "mms-durban-za",
+    "name": "Moses Mabhida Stadium",
+    "city": "Durban",
+    "totalStandardCapacity": 56000,
+    "generalCapacity": 48500,
+    "vipCapacity": 7500
+  },
+  "stands": [
+    {
+      "id": "WEST",
+      "name": "West Stand (Main VIP & Media)",
+      "orientation": "Isaiah Ntshangase Rd",
+      "recommendedParking": ["P1", "P2 (Underground VIP)"],
+      "tiers": [
+        {
+          "id": "WEST_L1_LOWER",
+          "name": "West Lower Bowl",
+          "level": 1,
+          "category": "GENERAL",
+          "isGeneralAdmission": true,
+          "basePriceZAR": 120,
+          "blocks": ["W101", "W102", "W103", "W104", "W105", "W106"]
+        },
+        {
+          "id": "WEST_L3_VIP",
+          "name": "West VIP Tier 1 (Suites & Presidential)",
+          "level": 3,
+          "category": "VIP",
+          "isGeneralAdmission": false,
+          "parkingRatio": 0.25,
+          "units": [
+            { "id": "PRESIDENTIAL_SUITE", "name": "Presidential Suite", "capacity": 120, "restricted": true },
+            { "id": "GOLD_CLUB_WEST", "name": "Gold Business Club", "capacity": 450, "basePriceZAR": 1850 },
+            { "id": "WEST_SUITES_L3", "name": "Executive Suites (301–332)", "capacity": 960, "seatsPerSuite": 30 }
+          ]
+        },
+        {
+          "id": "WEST_L5_VIP",
+          "name": "West VIP Tier 2 (Platinum & Suites)",
+          "level": 5,
+          "category": "VIP",
+          "isGeneralAdmission": false,
+          "parkingRatio": 0.25,
+          "units": [
+            { "id": "PLATINUM_CLUB", "name": "Platinum Business Club", "capacity": 500, "basePriceZAR": 2400 },
+            { "id": "WEST_SUITES_L5", "name": "Executive Suites (501–532)", "capacity": 960, "seatsPerSuite": 30 }
+          ]
+        },
+        {
+          "id": "WEST_L6_UPPER",
+          "name": "West Upper Bowl",
+          "level": 6,
+          "category": "GENERAL",
+          "isGeneralAdmission": true,
+          "basePriceZAR": 80,
+          "blocks": ["W601", "W602", "W603", "W604", "W605", "W606"]
+        }
+      ]
+    },
+    {
+      "id": "EAST",
+      "name": "East Stand (Ocean / Beachfront)",
+      "orientation": "Snell Parade",
+      "recommendedParking": ["P3", "P4"],
+      "tiers": [
+        {
+          "id": "EAST_L1_LOWER",
+          "name": "East Lower Bowl",
+          "level": 1,
+          "category": "GENERAL",
+          "isGeneralAdmission": true,
+          "basePriceZAR": 100,
+          "blocks": ["E101", "E102", "E103", "E104", "E105", "E106"]
+        },
+        {
+          "id": "EAST_L3_VIP",
+          "name": "East VIP Tier 1 (Suites & Business Club)",
+          "level": 3,
+          "category": "VIP",
+          "isGeneralAdmission": false,
+          "parkingRatio": 0.25,
+          "units": [
+            { "id": "DIAMOND_CLUB_EAST", "name": "Diamond Business Club", "capacity": 400, "basePriceZAR": 1650 },
+            { "id": "EAST_SUITES_L3", "name": "Executive Suites (333–364)", "capacity": 960, "seatsPerSuite": 30 }
+          ]
+        },
+        {
+          "id": "EAST_L5_VIP",
+          "name": "East VIP Tier 2 (Suites)",
+          "level": 5,
+          "category": "VIP",
+          "isGeneralAdmission": false,
+          "parkingRatio": 0.25,
+          "units": [
+            { "id": "EAST_SUITES_L5", "name": "Executive Suites (533–564)", "capacity": 960, "seatsPerSuite": 30 }
+          ]
+        },
+        {
+          "id": "EAST_L6_UPPER",
+          "name": "East Upper Bowl",
+          "level": 6,
+          "category": "GENERAL",
+          "isGeneralAdmission": true,
+          "basePriceZAR": 80,
+          "blocks": ["E601", "E602", "E603", "E604", "E605", "E606"]
+        }
+      ]
+    },
+    {
+      "id": "NORTH",
+      "name": "North Stand (Behind Goal)",
+      "orientation": "Umgeni River Side",
+      "recommendedParking": ["P5", "P6"],
+      "tiers": [
+        {
+          "id": "NORTH_L1_LOWER",
+          "name": "North Lower Bowl",
+          "level": 1,
+          "category": "GENERAL",
+          "isGeneralAdmission": true,
+          "basePriceZAR": 70,
+          "blocks": ["N101", "N102", "N103", "N104"]
+        },
+        {
+          "id": "NORTH_L5_CORNERS",
+          "name": "North Arch Window Suites (NW & NE)",
+          "level": 5,
+          "category": "VIP",
+          "isGeneralAdmission": false,
+          "parkingRatio": 0.25,
+          "units": [
+            { "id": "ARCH_SUITE_NW", "name": "North-West Arch Suite", "capacity": 60 },
+            { "id": "ARCH_SUITE_NE", "name": "North-East Arch Suite", "capacity": 60 }
+          ]
+        },
+        {
+          "id": "NORTH_L6_UPPER",
+          "name": "North Upper Bowl",
+          "level": 6,
+          "category": "GENERAL",
+          "isGeneralAdmission": true,
+          "basePriceZAR": 60,
+          "blocks": ["N601", "N602", "N603", "N604"]
+        }
+      ]
+    },
+    {
+      "id": "SOUTH",
+      "name": "South Stand (Behind Goal)",
+      "orientation": "Durban CBD Side",
+      "recommendedParking": ["P1", "P3"],
+      "tiers": [
+        {
+          "id": "SOUTH_L1_LOWER",
+          "name": "South Lower Bowl",
+          "level": 1,
+          "category": "GENERAL",
+          "isGeneralAdmission": true,
+          "basePriceZAR": 70,
+          "blocks": ["S101", "S102", "S103", "S104"]
+        },
+        {
+          "id": "SOUTH_L5_CORNERS",
+          "name": "South Arch Window Suites (SW & SE)",
+          "level": 5,
+          "category": "VIP",
+          "isGeneralAdmission": false,
+          "parkingRatio": 0.25,
+          "units": [
+            { "id": "ARCH_SUITE_SW", "name": "South-West Arch Suite", "capacity": 60 },
+            { "id": "ARCH_SUITE_SE", "name": "South-East Arch Suite", "capacity": 60 }
+          ]
+        },
+        {
+          "id": "SOUTH_L6_UPPER",
+          "name": "South Upper Bowl",
+          "level": 6,
+          "category": "GENERAL",
+          "isGeneralAdmission": true,
+          "basePriceZAR": 60,
+          "blocks": ["S601", "S602", "S603", "S604"]
+        }
+      ]
+    }
+  ]
+}
