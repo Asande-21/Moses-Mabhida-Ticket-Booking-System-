@@ -58,4 +58,4 @@ Parking and shuttle booking, group split payment, accessible seating, gate and q
 
 ## Credits
 
-Built by Snethemba Asande Mthembu (UKZN) with Claude. Three.js (MIT). Venue data and seat-map SVG supplied by the author.
+Built by Snethemba Asande Mthembu. Three.js (MIT). Venue data and seat-map SVG supplied by the author.
